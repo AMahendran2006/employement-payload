@@ -1,0 +1,103 @@
+.head {
+        background-color: #f8f8f8;
+    color: #070766;
+    border-radius: 7px;
+    padding: 0px 14px;
+    border: 2px, solid, #000000;
+    cursor: pointer;
+}
+.menu{
+    display: flex;
+     background-color: #070766;
+    text-align: center;
+    color: white;
+    margin: 0px;
+    padding: 0px 26px;
+    justify-content: space-between;
+    cursor: pointer;
+    
+}
+.menuitem{
+    list-style: none;
+    cursor: pointer;
+}
+.menubar{
+   
+    display: flex;
+    justify-content: space-around;
+    gap: 56px;
+    font-size: 19px;
+    list-style: none;
+    align-items: center;
+    
+}
+.box{display: block;
+    align-items: center;
+
+}
+.dashboard{
+        display: block;
+    text-align: center;
+    align-content: center;
+    background: #e1e1e1;
+        padding-bottom: 27px;
+
+}
+    .btn{
+    background-color: #070766;
+    color: white;
+    border-radius: 7px;
+    padding: 6px 28px;
+    border: 2px, solid, #000000;
+    margin-top: 35px;
+    
+    cursor: pointer;
+}
+    
+.loginform{
+    
+       font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 6px;
+    text-align: center;
+    
+    
+    
+    
+}
+.label{
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 6px;
+    
+    margin-right: 20px;
+    
+}
+.menuitem:hover{
+    background-color: #ffffff;
+    color: #070766;
+    border-radius: 3px;
+    scale: 1.2;
+    font-size: 20px;
+}
+.head:hover{
+    background-color: #070766;
+    color: white;
+    border: 2px solid white;
+    font-size: 20px;
+
+    
+}
+.btn:hover{
+    background-color: white;
+    color: #070766;
+    border: 2px solid #070766;
+    font-size: 20px;
+
+    
+}
+.acc{
+    font-size: 20px;
+    font-weight: 500;
+    margin-top: 20px;
+}
